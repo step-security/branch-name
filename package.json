@@ -28,7 +28,7 @@
     "axios": "^1.21.1"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "eslint": "^8.57.1"
   }
 }
